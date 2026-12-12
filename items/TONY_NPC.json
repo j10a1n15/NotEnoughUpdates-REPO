@@ -10,10 +10,150 @@
   "clickcommand": "",
   "crafttext": "",
   "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
-  "infoType": "",
-  "info": [],
+  "infoType": "WIKI_URL",
+  "info": [
+    "https://hypixelskyblock.minecraft.wiki/w/Tony"
+  ],
   "island": "farming_1",
   "x": 278,
   "y": 104,
-  "z": -545
+  "z": -545,
+  "recipes": [
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_COOKIE:16",
+        "COCOA_GENERATOR_11"
+      ],
+      "result": "COCOA_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_PUMPKIN:1024",
+        "PUMPKIN_GENERATOR_11"
+      ],
+      "result": "PUMPKIN_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_RAW_CHICKEN:1024",
+        "CHICKEN_GENERATOR_11"
+      ],
+      "result": "CHICKEN_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_BROWN_MUSHROOM:512",
+        "ENCHANTED_RED_MUSHROOM:512",
+        "MUSHROOM_GENERATOR_11"
+      ],
+      "result": "MUSHROOM_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_CACTUS:32",
+        "CACTUS_GENERATOR_11"
+      ],
+      "result": "CACTUS_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_GRILLED_PORK:16",
+        "PIG_GENERATOR_11"
+      ],
+      "result": "PIG_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_WHEAT:1024",
+        "WHEAT_GENERATOR_11"
+      ],
+      "result": "WHEAT_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_LEATHER:1024",
+        "COW_GENERATOR_11"
+      ],
+      "result": "COW_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_SUGAR_CANE:32",
+        "SUGAR_CANE_GENERATOR_11"
+      ],
+      "result": "SUGAR_CANE_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_MELON_BLOCK:32",
+        "MELON_GENERATOR_11"
+      ],
+      "result": "MELON_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_NETHER_STALK:1024",
+        "NETHER_WARTS_GENERATOR_11"
+      ],
+      "result": "NETHER_WARTS_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_GOLDEN_CARROT:32",
+        "CARROT_GENERATOR_11"
+      ],
+      "result": "CARROT_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_BAKED_POTATO:32",
+        "POTATO_GENERATOR_11"
+      ],
+      "result": "POTATO_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_COOKED_MUTTON:16",
+        "SHEEP_GENERATOR_11"
+      ],
+      "result": "SHEEP_GENERATOR_12"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_PELT:75",
+        "ENCHANTED_COOKED_RABBIT:16",
+        "RABBIT_GENERATOR_11"
+      ],
+      "result": "RABBIT_GENERATOR_12"
+    }
+  ]
 }
